@@ -17,10 +17,42 @@
 
 TAAS 교통사고 자료를 2018~2020년, 2021~2023년, 2024년 세 기간으로 나눠 사고 건수, 사상 정도, 주요 법규 위반, 통행속도 변화를 비교했어요.
 
-## 참고한 자료
-- 속도와 교통안전의 관계를 다룬 파워 모델(Power Model) 연구
-- 도시부 도로 안전속도 5030 시행 전후 통행속도 변화 분석
-- 서울시 차량통행속도 보고서
+## 참고 자료
+
+직접 만들지 않은 내용은 아래 자료에서 발췌·참고했어요. 원문 파일은 저작권 때문에 저장소에 올리지 않고 목록만 남겼어요.
+
+**연구·보고서**
+- Solomon, D. (1964). *Accidents on Main Rural Highways Related to Speed, Driver, and Vehicle*. 미국 연방도로국
+- Nilsson, G. (1982), Elvik, R. (2009). *The Power Model of the Relationship between Speed and Road Safety*. 노르웨이 교통경제연구소(TØI)
+- 한상진·엄기종·송원방. 「도시부 도로의 안전속도 5030 시행 전후 통행시간 변화 분석」
+- 「스마트 어린이보호구역 도입방안 연구」
+- 서울특별시. 「서울시 차량통행속도 보고서」(2018~2025)
+- COVID-19 Mobility Data Collection of Seoul, South Korea (KAIST) — <https://arxiv.org/abs/2006.08365>
+- 도로교통공단(2023.5.31). 교통사고 사망자 수 10년 연속 감소 보도자료 — <https://www.koroad.or.kr/main/board/6/88327/board_view.do>
+- 도로교통공단 TAAS 교통사고분석시스템(율곡로·헌릉로·마들로 사고 자료)
+- 서울시 TOPIS 도로별·일자별 통행속도 — <https://topis.seoul.go.kr/refRoom/openRefRoom_1.do>
+
+**정책·해외 사례**
+- 국토교통부: 안전속도 5030 시행 100일, 보행사망자 큰 폭 감소 — <https://molit.go.kr/USR/NEWS/m_71/dtl.jsp?id=95085905>
+- 서울시: 하반기 내 '안전속도 5030' 전역 확대 — <https://news.seoul.go.kr/traffic/archives/503822>
+- 서울시: 녹색교통진흥지역 특별종합대책 — <https://news.seoul.go.kr/traffic/archives/36432>
+- 내 손안에 서울: 사대문 안 '안전속도 5030' 전면 시행 — <https://mediahub.seoul.go.kr/archives/1197171>
+- 대한민국 정책브리핑: 코로나19로 대중교통 이용 27% 감소 — <https://www.korea.kr/briefing/policyBriefingView.do?newsId=148885347>
+- 싱가포르 LTA: A Safer Journey to School — <https://www.henryparkpri.moe.edu.sg/files/9__Land_Transport_Authority__LTA_.pdf>
+- 싱가포르: Walkable and Bikeable Cities — Lessons from Seoul and Singapore — <https://isomer-user-content.by.gov.sg/50/58e85d97-1aa7-4acb-b886-0c1fc4030ebf/walkable-and-bikeable-cities.pdf>
+- 싱가포르 LTA: Land Transport Master Plan — <https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/master-plans/pdf/LTMP-Report.pdf>
+
+**기사**
+- 소셜포커스: 안전속도 5030 시행 100일 후 효과 — <https://www.socialfocus.co.kr/news/articleView.html?idxno=10780>
+- 디지털데일리: 스쿨존 속도 규제 설문 — <https://m.ddaily.co.kr/page/view/2023010215372137753>
+- 한국경제: 운전자 5명 중 4명 '스쿨존 속도 제한 시간제로' — <https://www.hankyung.com/article/202403253509i>
+- 동아일보: 5030 정책에 대한 운수업계 종사자 의견 — <https://www.donga.com/news/Society/article/all/20210419/106482939/1>
+- 영남일보: 대구외곽순환고속도로 안전속도 5030 개선 — <https://www.yeongnam.com/web/view.php?key=20220715010002029>
+- 경향신문: 고양 통일로 제한속도 변경 — <https://www.khan.co.kr/article/201105102229135>
+- KBS: 대구시 스쿨존 속도제한 변경 설문 — <https://news.kbs.co.kr/news/pc/view/view.do?ncd=8312905>
+- KBS: 스쿨존 시간제 제한속도 LED 표지판 — <https://news.kbs.co.kr/news/pc/view/view.do?ncd=7768545>
+- 오토데일리: 어린이보호구역 시간제 속도제한 시행 — <https://www.autodaily.co.kr/news/articleView.html?idxno=509116>
+- 사진: 내 손안에 서울(창덕궁, 헌릉로 중앙차로), 네이버 거리뷰(한천초 앞 어린이보호구역), 서울시내버스 C-ITS 단말기(브런치)
 
 ---
 
